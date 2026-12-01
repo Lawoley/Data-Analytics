@@ -8,8 +8,8 @@ End-to-end ecommerce analytics project using SQL and Power BI to analyse custome
 
 Folder: [Martrhod-Analytics](Martrhod-Analytics/)
 
-## Internship
+## DecodeLabs-Internship
 
-Internship and training work: my DecodeLabs data analyst internship and the TS Academy task set (data cleaning, exploratory data analysis, SQL analysis).
+My one-month Data Analyst internship at DecodeLabs, in three tasks: data cleaning, exploratory data analysis, and SQL data analysis.
 
-Folder: [Internship](Internship/)
+Folder: [DecodeLabs-Internship](DecodeLabs-Internship/)
